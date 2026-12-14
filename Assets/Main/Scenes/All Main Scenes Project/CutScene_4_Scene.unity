@@ -4321,7 +4321,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4984177965433441110, guid: 48c3ad13977f20a4095fce6c0186711c, type: 3}
       propertyPath: m_Name
-      value: Ship
+      value: Main Ship
       objectReference: {fileID: 0}
     - target: {fileID: 4984177965433441110, guid: 48c3ad13977f20a4095fce6c0186711c, type: 3}
       propertyPath: m_StaticEditorFlags
@@ -4330,6 +4330,26 @@ PrefabInstance:
     - target: {fileID: 5067608245085224069, guid: 48c3ad13977f20a4095fce6c0186711c, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5204508658862939528, guid: 48c3ad13977f20a4095fce6c0186711c, type: 3}
+      propertyPath: rollSpeed
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 5204508658862939528, guid: 48c3ad13977f20a4095fce6c0186711c, type: 3}
+      propertyPath: rollAmount
+      value: 1.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 5204508658862939528, guid: 48c3ad13977f20a4095fce6c0186711c, type: 3}
+      propertyPath: pitchAmount
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 5204508658862939528, guid: 48c3ad13977f20a4095fce6c0186711c, type: 3}
+      propertyPath: verticalSpeed
+      value: 0.7
+      objectReference: {fileID: 0}
+    - target: {fileID: 5204508658862939528, guid: 48c3ad13977f20a4095fce6c0186711c, type: 3}
+      propertyPath: verticalAmount
+      value: 0.05
       objectReference: {fileID: 0}
     - target: {fileID: 5387569991166954289, guid: 48c3ad13977f20a4095fce6c0186711c, type: 3}
       propertyPath: m_StaticEditorFlags
@@ -4505,10 +4525,7 @@ PrefabInstance:
     - {fileID: 920315354776283181, guid: 48c3ad13977f20a4095fce6c0186711c, type: 3}
     - {fileID: 3306907884332689094, guid: 48c3ad13977f20a4095fce6c0186711c, type: 3}
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 4984177965433441110, guid: 48c3ad13977f20a4095fce6c0186711c, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 962066335}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 48c3ad13977f20a4095fce6c0186711c, type: 3}
 --- !u!4 &601958593 stripped
 Transform:
@@ -5963,29 +5980,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 7915993163180168968, guid: 18665362feb1b494fbeda66c24a91d57, type: 3}
   m_PrefabInstance: {fileID: 981436371}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &962066334 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 4984177965433441110, guid: 48c3ad13977f20a4095fce6c0186711c, type: 3}
-  m_PrefabInstance: {fileID: 601958592}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &962066335
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 962066334}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5c49afabb83ccf740afd124cdcc46d97, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::BoatFloating
-  verticalSpeed: 0.7
-  verticalAmount: 0.05
-  rollSpeed: 0.5
-  rollAmount: 1.5
-  pitchSpeed: 0.6
-  pitchAmount: 0.5
 --- !u!1 &965911793
 GameObject:
   m_ObjectHideFlags: 0
