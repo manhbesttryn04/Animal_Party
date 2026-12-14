@@ -1,7 +1,7 @@
 
 using UnityEngine;
 
-public class BoatFloating : MonoBehaviour
+public class ShipFloating : MonoBehaviour
 {
     [Header("Boat Floating Settings")]
     [SerializeField] private float verticalSpeed = 1f;
