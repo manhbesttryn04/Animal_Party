@@ -1,8 +1,10 @@
-
 using UnityEngine;
 
 public class ShipFloating : MonoBehaviour
 {
+    [Header("Target Object")]
+    [SerializeField] private Transform targetObject;
+
     [Header("Boat Floating Settings")]
     [SerializeField] private float verticalSpeed = 1f;
     [SerializeField] private float verticalAmount = 0.2f;
@@ -19,34 +21,35 @@ public class ShipFloating : MonoBehaviour
 
     private void Start()
     {
-        startPosition = transform.localPosition;
-        startRotation = transform.localRotation;
+        if (targetObject == null)
+        {
+            enabled = false;
+            return;
+        }
+
+        startPosition = targetObject.localPosition;
+        startRotation = targetObject.localRotation;
     }
 
     private void Update()
     {
+        if (targetObject == null) return;
+
         Floating();
         Rocking();
     }
 
     private void Floating()
     {
-        float yOffset = Mathf.Sin(Time.time * verticalSpeed)
-                        * verticalAmount;
-
-        transform.localPosition = startPosition
-                                + Vector3.up * yOffset;
+        float yOffset = Mathf.Sin(Time.time * verticalSpeed) * verticalAmount;
+        targetObject.localPosition = startPosition + Vector3.up * yOffset;
     }
 
     private void Rocking()
     {
-        float roll = Mathf.Sin(Time.time * rollSpeed)
-                     * rollAmount;
+        float roll = Mathf.Sin(Time.time * rollSpeed) * rollAmount;
+        float pitch = Mathf.Sin(Time.time * pitchSpeed) * pitchAmount;
 
-        float pitch = Mathf.Sin(Time.time * pitchSpeed)
-                      * pitchAmount;
-
-        transform.localRotation = startRotation
-            * Quaternion.Euler(pitch, 0f, roll);
+        targetObject.localRotation = startRotation * Quaternion.Euler(pitch, 0f, roll);
     }
 }

@@ -4463,6 +4463,30 @@ PrefabInstance:
       propertyPath: m_StaticEditorFlags
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8369390886873038407, guid: 48c3ad13977f20a4095fce6c0186711c, type: 3}
+      propertyPath: rollSpeed
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 8369390886873038407, guid: 48c3ad13977f20a4095fce6c0186711c, type: 3}
+      propertyPath: pitchSpeed
+      value: 0.6
+      objectReference: {fileID: 0}
+    - target: {fileID: 8369390886873038407, guid: 48c3ad13977f20a4095fce6c0186711c, type: 3}
+      propertyPath: rollAmount
+      value: 1.6
+      objectReference: {fileID: 0}
+    - target: {fileID: 8369390886873038407, guid: 48c3ad13977f20a4095fce6c0186711c, type: 3}
+      propertyPath: pitchAmount
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 8369390886873038407, guid: 48c3ad13977f20a4095fce6c0186711c, type: 3}
+      propertyPath: verticalSpeed
+      value: 0.7
+      objectReference: {fileID: 0}
+    - target: {fileID: 8369390886873038407, guid: 48c3ad13977f20a4095fce6c0186711c, type: 3}
+      propertyPath: verticalAmount
+      value: 0.05
+      objectReference: {fileID: 0}
     - target: {fileID: 8370893169784737288, guid: 48c3ad13977f20a4095fce6c0186711c, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 2147483647

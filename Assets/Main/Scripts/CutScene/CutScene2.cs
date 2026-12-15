@@ -448,7 +448,7 @@ public class CutScene2 : MonoBehaviour
 
         yield return StartCoroutine(MoveToTransform(transVideos[9]));
 
-        audio.PlayEnvironment(audio.creakingMastClip);
+        audio.PlayEnvironment(audio.creakingMastClip);   
 
         yield return new WaitForSeconds(5f);
 

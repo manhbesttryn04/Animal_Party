@@ -1199,9 +1199,129 @@ PrefabInstance:
       propertyPath: verticalAmount
       value: 0.12
       objectReference: {fileID: 0}
+    - target: {fileID: 1692033554493795016, guid: 48c3ad13977f20a4095fce6c0186711c, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.64278764
+      objectReference: {fileID: 0}
+    - target: {fileID: 1692033554493795016, guid: 48c3ad13977f20a4095fce6c0186711c, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.7660445
+      objectReference: {fileID: 0}
+    - target: {fileID: 1692033554493795016, guid: 48c3ad13977f20a4095fce6c0186711c, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -100
+      objectReference: {fileID: 0}
+    - target: {fileID: 1745028448053612363, guid: 48c3ad13977f20a4095fce6c0186711c, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.64278764
+      objectReference: {fileID: 0}
+    - target: {fileID: 1745028448053612363, guid: 48c3ad13977f20a4095fce6c0186711c, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.76604444
+      objectReference: {fileID: 0}
+    - target: {fileID: 1745028448053612363, guid: 48c3ad13977f20a4095fce6c0186711c, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 100
+      objectReference: {fileID: 0}
     - target: {fileID: 4984177965433441110, guid: 48c3ad13977f20a4095fce6c0186711c, type: 3}
       propertyPath: m_Name
       value: Main Ship
+      objectReference: {fileID: 0}
+    - target: {fileID: 8088874178032883406, guid: 48c3ad13977f20a4095fce6c0186711c, type: 3}
+      propertyPath: ShapeModule.angle
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 8088874178032883406, guid: 48c3ad13977f20a4095fce6c0186711c, type: 3}
+      propertyPath: SizeModule.enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8088874178032883406, guid: 48c3ad13977f20a4095fce6c0186711c, type: 3}
+      propertyPath: SizeModule.curve.scalar
+      value: 1.5254256
+      objectReference: {fileID: 0}
+    - target: {fileID: 8088874178032883406, guid: 48c3ad13977f20a4095fce6c0186711c, type: 3}
+      propertyPath: InitialModule.startSize.scalar
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8088874178032883406, guid: 48c3ad13977f20a4095fce6c0186711c, type: 3}
+      propertyPath: SizeModule.curve.maxCurve.m_Curve.Array.data[1].time
+      value: 0.99221045
+      objectReference: {fileID: 0}
+    - target: {fileID: 8088874178032883406, guid: 48c3ad13977f20a4095fce6c0186711c, type: 3}
+      propertyPath: SizeModule.curve.maxCurve.m_Curve.Array.data[0].value
+      value: 0.40769196
+      objectReference: {fileID: 0}
+    - target: {fileID: 8088874178032883406, guid: 48c3ad13977f20a4095fce6c0186711c, type: 3}
+      propertyPath: SizeModule.curve.maxCurve.m_Curve.Array.data[1].value
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8088874178032883406, guid: 48c3ad13977f20a4095fce6c0186711c, type: 3}
+      propertyPath: SizeModule.curve.maxCurve.m_Curve.Array.data[0].outSlope
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8088874178032883406, guid: 48c3ad13977f20a4095fce6c0186711c, type: 3}
+      propertyPath: SizeModule.curve.maxCurve.m_Curve.Array.data[1].outSlope
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8369390886873038407, guid: 48c3ad13977f20a4095fce6c0186711c, type: 3}
+      propertyPath: rollSpeed
+      value: 0.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 8369390886873038407, guid: 48c3ad13977f20a4095fce6c0186711c, type: 3}
+      propertyPath: pitchSpeed
+      value: 0.6
+      objectReference: {fileID: 0}
+    - target: {fileID: 8369390886873038407, guid: 48c3ad13977f20a4095fce6c0186711c, type: 3}
+      propertyPath: rollAmount
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 8369390886873038407, guid: 48c3ad13977f20a4095fce6c0186711c, type: 3}
+      propertyPath: pitchAmount
+      value: 1.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 8369390886873038407, guid: 48c3ad13977f20a4095fce6c0186711c, type: 3}
+      propertyPath: verticalSpeed
+      value: 1.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8369390886873038407, guid: 48c3ad13977f20a4095fce6c0186711c, type: 3}
+      propertyPath: verticalAmount
+      value: 0.12
+      objectReference: {fileID: 0}
+    - target: {fileID: 8987081937663091336, guid: 48c3ad13977f20a4095fce6c0186711c, type: 3}
+      propertyPath: ShapeModule.angle
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 8987081937663091336, guid: 48c3ad13977f20a4095fce6c0186711c, type: 3}
+      propertyPath: SizeModule.enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8987081937663091336, guid: 48c3ad13977f20a4095fce6c0186711c, type: 3}
+      propertyPath: SizeModule.curve.scalar
+      value: 1.5254256
+      objectReference: {fileID: 0}
+    - target: {fileID: 8987081937663091336, guid: 48c3ad13977f20a4095fce6c0186711c, type: 3}
+      propertyPath: InitialModule.startSize.scalar
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8987081937663091336, guid: 48c3ad13977f20a4095fce6c0186711c, type: 3}
+      propertyPath: SizeModule.curve.maxCurve.m_Curve.Array.data[1].time
+      value: 0.99221045
+      objectReference: {fileID: 0}
+    - target: {fileID: 8987081937663091336, guid: 48c3ad13977f20a4095fce6c0186711c, type: 3}
+      propertyPath: SizeModule.curve.maxCurve.m_Curve.Array.data[0].value
+      value: 0.40769196
+      objectReference: {fileID: 0}
+    - target: {fileID: 8987081937663091336, guid: 48c3ad13977f20a4095fce6c0186711c, type: 3}
+      propertyPath: SizeModule.curve.maxCurve.m_Curve.Array.data[1].value
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8987081937663091336, guid: 48c3ad13977f20a4095fce6c0186711c, type: 3}
+      propertyPath: SizeModule.curve.maxCurve.m_Curve.Array.data[0].outSlope
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8987081937663091336, guid: 48c3ad13977f20a4095fce6c0186711c, type: 3}
+      propertyPath: SizeModule.curve.maxCurve.m_Curve.Array.data[1].outSlope
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2540,13 +2660,6 @@ MonoBehaviour:
   moveDistance: 1000
   moveSpeed: 5
   rotateSpeed: 3
-  reachThreshold: 0.1
-  verticalSpeed: 0.5
-  verticalAmount: 0.015
-  rollSpeed: 0.3
-  rollAmount: 0.5
-  pitchSpeed: 0.4
-  pitchAmount: 0.2
   isStop: 0
 --- !u!1001 &1660717164
 PrefabInstance:
@@ -3294,13 +3407,6 @@ MonoBehaviour:
   moveDistance: 1000
   moveSpeed: 10
   rotateSpeed: 3
-  reachThreshold: 0.1
-  verticalSpeed: 0.5
-  verticalAmount: 0.015
-  rollSpeed: 0.3
-  rollAmount: 0.5
-  pitchSpeed: 0.4
-  pitchAmount: 0.2
   isStop: 0
 --- !u!1 &305143036098186481
 GameObject:
