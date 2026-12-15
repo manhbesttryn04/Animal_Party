@@ -571,6 +571,7 @@ public class MainMenuController : MonoBehaviour
         audio.PlayMusic(audio.musicMainMenuClip);
       //  audio.PlaySFXNoOneShot(audio.theNightClip);
         audio.PlayEnvironment(audio.theSeaClip);
+        audio.PlayEnvironment(audio.creakingMastClip);
        // audio.PlayEnvironment(audio.theSeaAndShipClip);
         
     }

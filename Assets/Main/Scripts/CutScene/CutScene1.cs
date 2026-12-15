@@ -346,6 +346,7 @@ public class CutScene1 : MonoBehaviour
         StartCoroutine(ShowFirstSubtitleWithDelay(0, false, 0.2f));
 
         yield return StartCoroutine(MoveAndRotate(transVideoList[0]));
+        audio.PlayEnvironment(audio.creakingMastClip);
 
         yield return new WaitForSeconds(1f);
 

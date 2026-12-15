@@ -206,6 +206,7 @@ MonoBehaviour:
   theNightClip: {fileID: 8300000, guid: 601bd3774aceb90429922d00ac95f9dc, type: 3}
   theSeaAndShipClip: {fileID: 8300000, guid: 054323e4c4d4fdd4bb9ce1d2f5154cdf, type: 3}
   musicMainMenuClip: {fileID: 8300000, guid: d5360c49d57f0904eb2a3abf793d8c42, type: 3}
+  creakingMastClip: {fileID: 8300000, guid: ec217425f3f216a43a21948bda955ef4, type: 3}
   musicChooseSceneClip: {fileID: 8300000, guid: bbad73316f54e68438f025f36091b979, type: 3}
   doneChooseClickClip: {fileID: 8300000, guid: ba92408c32b2f434e80b736f80629a47, type: 3}
   startGameButtonClickClip: {fileID: 8300000, guid: 43d9f88081ddaef459a404a95fce457d, type: 3}

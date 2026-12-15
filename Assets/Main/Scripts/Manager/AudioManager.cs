@@ -37,6 +37,7 @@ public class AudioManager : MonoBehaviour
     public AudioClip theNightClip;
     public AudioClip theSeaAndShipClip;
     public AudioClip musicMainMenuClip;
+    public AudioClip creakingMastClip;
     [Header("Choose Scene")]
     public AudioClip musicChooseSceneClip;
     public AudioClip doneChooseClickClip;

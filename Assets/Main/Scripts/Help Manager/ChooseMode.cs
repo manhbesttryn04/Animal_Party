@@ -174,6 +174,7 @@ public class ChooseMode : MonoBehaviour
         {
             audio.PlayMusic(audio.musicChooseSceneClip);
             audio.PlayEnvironment(audio.theSeaClip);
+            audio.PlayEnvironment(audio.creakingMastClip);
         }
     }
 
